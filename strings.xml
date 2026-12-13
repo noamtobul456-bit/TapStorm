@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TapStorm</string>
+    <string name="service_desc">Lets TapStorm perform taps on screen at the speed you set. It does not read or collect anything on your screen.</string>
+</resources>
